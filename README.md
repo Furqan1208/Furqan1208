@@ -1,71 +1,74 @@
-<h1 align="center">🖥️ Furqan Patel — Cybersecurity Explorer</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXlvYnJrMDdnZ3dsZ3V5M3ZwbTcwcjM1am9tZnBhMWI3MXdjNzVlMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RbDKaczqWovIugyJmW/giphy.gif" width="200">
-</p>
+# `root@furqan:~$ whoami`
 
----
+### **Furqan Patel** · Cybersecurity Explorer
 
-### 👨‍💻 About Me
-- 🧑‍🎓 BSc in Computer Science (Cybersecurity) at NED University
-- 🛠️ Skilled with: SIEM, XDR, EDR, IDS/IPS, Suricata, Zeek, Wireshark, Nessus, Metasploit
-- 🧠 Passionate about Blue Team operations, threat detection, and building automated security pipelines
+**Blue Team • Detection Engineering • Security Labs**
 
----
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-connect-00D9A6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/furqanpatel/)
+[![Email](https://img.shields.io/badge/EMAIL-say_hello-7B61FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mfurqanpatel61@gmail.com)
 
-### 🛡️ Cybersecurity Tools & Skills
+```text
+┌─ OPERATOR PROFILE ───────────────────────────────────────┐
+│  Mission   : Turn noisy signals into useful detections  │
+│  Focus     : Blue Team · Threat Hunting · Network Intel │
+│  Base      : NED University · BSc Computer Science     │
+└─────────────────────────────────────────────────────────┘
+```
 
-bash
-Languages       : Python | Bash | SQL | C++
-Security Tools  : Suricata | Zeek | Wireshark | Nmap | Metasploit | Nessus | ELK Stack
-Platforms       : Linux (Ubuntu, Kali) | Windows
-Concepts        : SIEM, XDR, Threat Hunting, Network Forensics, Log Analysis, Vulnerability Scanning
-
+</div>
 
 ---
 
-### 📜 Certifications
+## `01 / ABOUT`
 
-- ✅ **Ethical Hacking Essentials** – EC-Council
-- ✅ **Cybersecurity Essentials** – IBM
-- ✅ **Linux Fundamentals** – Cybrary
-- ✅ **Networking Essentials** – Cisco
-- ✅ **Huawei HCIA-Datacom** – Networking & Infrastructure
+Computer Science student specializing in **Cybersecurity** at **NED University**. I enjoy exploring how systems behave, tracing the stories hidden in logs, and building practical security labs that make detection more tangible.
 
----
+> **Signal over noise. Curiosity over assumptions. Evidence over guesswork.**
 
-### 🚧 Projects & Labs
+## `02 / TOOLKIT`
 
-- 🔍 **XDR Lab (ELK + Zeek + Suricata)**  
-  Created a custom Extended Detection and Response (XDR) setup to detect malware, port scans, brute-force attempts using Kibana dashboards and alerting.
+| **Layer** | **Tools & Focus** |
+| --- | --- |
+| `DETECTION` | SIEM · XDR · EDR · Threat Hunting · Log Analysis |
+| `NETWORK` | Suricata · Zeek · Wireshark · IDS/IPS · Network Forensics |
+| `ASSESSMENT` | Nessus · Metasploit · Vulnerability Scanning |
+| `STACK` | Python · Bash · SQL · C++ · ELK Stack |
+| `SYSTEMS` | Linux (Ubuntu, Kali) · Windows |
 
-- ⚔️ **CTF Challenge Logs**  
-  Writeups and detection rules inspired by CTF experiences (Trend Micro, Cyber Combat, etc.)
+## `03 / FIELD NOTES`
 
-- 📜 **SIEM Rules & Use Cases**  
-  Practical detection logic and correlation rules for brute-force, malware beaconing, and DDoS.
+### [XDR Lab — ELK + Zeek + Suricata](https://github.com/Furqan1208)
+A hands-on XDR-style lab combining network telemetry and centralized logs, with Kibana dashboards and alerting to explore detections for scans, brute-force activity, and malware-like behavior.
 
----
+### [Binary Analyzer](https://github.com/Furqan1208/Binary-Analyzer)
+A Python-based executable inspection tool using LIEF, with anomaly detection, entropy analysis, and signature checks to help surface suspicious characteristics in PE files.
 
-### 📂 Repositories
+### [Reconnaissance & Enumeration Toolkit](https://github.com/Furqan1208/Pentest-Toolkit-For-Reconaissance-And-Enumeration)
+A modular toolkit for authorized security testing and lab work, bringing reconnaissance and enumeration workflows together with AI-assisted threat analysis.
 
-- [🔗 Pentest-Toolkit-For-Reconaissance-And-Enumeration](https://github.com/Furqan1208/Pentest-Toolkit-For-Reconaissance-And-Enumeration)  
-  A modular penetration testing toolkit for reconnaissance, enumeration, and exploitation simulation, featuring integrated tools and AI-assisted threat analysis.
+### CTF Challenge Logs & SIEM Use Cases
+A growing collection of lessons from challenges and practical detection ideas, including correlation logic for brute-force activity, beacon-like traffic, and denial-of-service patterns.
 
-- [🛠️ binary-analyzer](https://github.com/Furqan1208/Binary-Analyzer)  
-  Binary Analyzer is a Python-based malware analysis tool that inspects executable binaries using the LIEF library. It includes modules for anomaly detection, entropy  analysis, and signature checking, helping cybersecurity professionals identify potential threats in PE files.
+## `04 / CREDENTIALS`
 
----
+- **Ethical Hacking Essentials** — EC-Council
+- **Cybersecurity Essentials** — IBM
+- **Linux Fundamentals** — Cybrary
+- **Networking Essentials** — Cisco
+- **Huawei HCIA-Datacom** — Networking & Infrastructure
 
-<p align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExc2VkdzIwNzg2dXNtZXNheHNwcXUxODY2dms0czEwcGh2ajFpaDZrciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7bubzc43GQ3pQB7G/giphy.gif" width="600" />
-</p>
+## `05 / CONNECT`
 
-> "The quieter you become, the more you are able to hear." – Cybersecurity begins in the logs.
+Have a lab idea, a detection puzzle, or a good security resource to share? Find me on [LinkedIn](https://www.linkedin.com/in/furqanpatel/) or [send an email](mailto:mfurqanpatel61@gmail.com).
 
----
+<div align="center">
 
-### 📬 Contact Me
+```text
+[ LISTEN ] ──> [ INVESTIGATE ] ──> [ DETECT ] ──> [ LEARN ]
+```
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/furqanpatel/)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mfurqanpatel61@gmail.com)
+<sub>Stay curious. Keep the packets flowing. 🛡️</sub>
+
+</div>
